@@ -70,7 +70,7 @@ export default function Hero() {
         />
       ))}
 
-      <div className="relative z-10 h-full flex items-center justify-end px-6 md:px-16 lg:pr-32 xl:pr-40">
+      <div className="relative z-10 h-full flex items-center justify-start px-6 md:px-16 lg:pl-32 xl:pl-40">
         <motion.div
           variants={containerVariants}
           initial="hidden"
